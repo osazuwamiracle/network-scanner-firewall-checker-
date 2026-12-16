@@ -26,3 +26,4 @@ Completed 2025. Published on GitHub.
 
 ## Related Projects
 See also: Phishing URL Detector, Windows Security Log Analyzer, AI Intrusion Detection.
+updated: 16th,December, 2026.
