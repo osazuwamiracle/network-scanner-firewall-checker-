@@ -12,7 +12,6 @@ A Python tool that scans a network to discover live hosts, open ports, and servi
 - Port scanning: TCP connect scan
 - Service detection: HTTP, FTP, SSH, Telnet
 - Firewall check: open risky ports (21, 23, 445, 3389)
-- Vulnerability hint: outdated / insecure services
 - Export scan results to CSV
 
 ## How To Run
